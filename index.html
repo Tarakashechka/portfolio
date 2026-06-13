@@ -189,6 +189,6 @@ const pb=document.getElementById('pdf');if(pb)pb.onclick=()=>window.print();
 let sx=0;addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});
 addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)go(i+(d<0?1:-1));},{passive:true});go(0);
 const navEl=document.querySelector('.nav');let navTimer;
-function showNav(){if(!navEl)return;navEl.classList.remove('hide');clearTimeout(navTimer);navTimer=setTimeout(()=>navEl.classList.add('hide'),2600);}
+function showNav(){if(!navEl)return;navEl.classList.remove('hide');clearTimeout(navTimer);navTimer=setTimeout(()=>navEl.classList.add('hide'),1000);}
 ['mousemove','keydown','click','touchstart','touchend'].forEach(ev=>addEventListener(ev,showNav,{passive:true}));
 showNav();</script></body></html>
